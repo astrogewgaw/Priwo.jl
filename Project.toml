@@ -1,7 +1,11 @@
 name = "Priwo"
 uuid = "bb7d4574-366f-4d3c-96c8-d2d452bd6473"
-authors = ["Ujjwal Panda <ujjwalpanda97@gmail.com> and contributors"]
+authors = ["Ujjwal Panda <ujjwalpanda97@gmail.com>"]
 version = "0.0.1"
+
+[deps]
+Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
+SIGPROCFiles = "5f30fb9f-668d-42ca-b792-67747b8fdcd1"
 
 [compat]
 julia = "1.9"

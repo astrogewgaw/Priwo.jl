@@ -1,5 +1,7 @@
 module Priwo
 
-# Write your package code here.
+using Reexport
+
+@reexport using SIGPROCFiles: loadhdr, loadtim, loadfil
 
 end
