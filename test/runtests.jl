@@ -1,16 +1,15 @@
+using Aqua
 using Test
 using Priwo
 
 @testset "Priwo.jl" begin
     # The loaders of SIGPROCFiles are reexported.
-    for name ∈ (:loadhdr, :loadtim, :loadfil)
+    for name in (:loadhdr, :loadtim, :loadfil)
         @test name ∈ names(Priwo)
         @test nameof(parentmodule(getfield(Priwo, name))) === :SIGPROCFiles
     end
-end
 
-using Aqua
-
-@testset "Aqua" begin
-    Aqua.test_all(Priwo)
+    @testset "Aqua" begin
+        Aqua.test_all(Priwo)
+    end
 end
